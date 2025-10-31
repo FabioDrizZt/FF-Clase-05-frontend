@@ -1,0 +1,37 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css");
+
+@font-face {
+  font-family: 'halloween'; /* set name */
+  src: url('../fonts/RubikWetPaint-Regular.ttf'); /* url of the font */
+}
+
+@font-face {
+  font-family: 'barbie'; /* set name */
+  src: url('../fonts/Modern_Dolly.ttf'); /* url of the font */
+}
+
+.bi-facebook{
+  font-size: 2rem;
+  color: blue;
+}
+
+body {
+  /* background: url('../img/matrix.png'); */
+  height: 100vh;
+  font-family: "barbie", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+.rubik-wet-paint-regular {
+  font-family: "Rubik Wet Paint", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+main {
+  width: 300px;
+  height: 300px;
+  background: no-repeat scroll center url('https://media-cldnry.s-nbcnews.com/image/upload/t_fit-760w,f_auto,q_auto:best/rockcms/2025-10/251027-lionel-messi-nightly-02-cs-d18258.jpg') ;
+  background-size: cover;
+  border-radius: 50%;
+}
